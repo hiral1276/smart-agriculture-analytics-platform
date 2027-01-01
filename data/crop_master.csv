@@ -1,0 +1,11 @@
+crop_id,crop_name,typical_growing_season
+1,Rice,Kharif
+2,Wheat,Rabi
+3,Maize,Kharif
+4,Cotton,Kharif
+5,Groundnut,Kharif
+6,Soybean,Kharif
+7,Sugarcane,Kharif
+8,Potato,Rabi
+9,Chickpea,Rabi
+10,Mustard,Rabi

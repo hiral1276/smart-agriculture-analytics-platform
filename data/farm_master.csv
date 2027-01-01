@@ -1,0 +1,51 @@
+farm_id,farm_name,location,area_acres,soil_type
+1,Green Valley Farm,"Nashik, Maharashtra",165,Black
+2,Sahyadri Agro Farm,"Pune, Maharashtra",46,Red
+3,Krishna Valley Farm,"Sangli, Maharashtra",93,Black
+4,Godavari Fields,"Nanded, Maharashtra",84,Alluvial
+5,Vidarbha Harvest Farm,"Nagpur, Maharashtra",183,Black
+6,Deccan Growers Farm,"Ahmednagar, Maharashtra",170,Red
+7,Mula Basin Farm,"Solapur, Maharashtra",213,Black
+8,Western Hills Farm,"Kolhapur, Maharashtra",58,Laterite
+9,Narmada Green Farm,"Indore, Madhya Pradesh",123,Black
+10,Malwa Agro Farm,"Ujjain, Madhya Pradesh",46,Black
+11,Chambal Fields,"Gwalior, Madhya Pradesh",83,Alluvial
+12,Vindhya Farm,"Rewa, Madhya Pradesh",138,Red
+13,Bundelkhand Harvest Farm,"Jhansi, Uttar Pradesh",46,Red
+14,Ganga Plains Farm,"Kanpur, Uttar Pradesh",79,Alluvial
+15,Awadh Agro Farm,"Lucknow, Uttar Pradesh",166,Alluvial
+16,Terai Fields,"Bareilly, Uttar Pradesh",146,Alluvial
+17,Bihar Agro Farm,"Patna, Bihar",83,Alluvial
+18,Kosi Valley Farm,"Purnia, Bihar",152,Alluvial
+19,Mithila Harvest Farm,"Darbhanga, Bihar",197,Alluvial
+20,Ganga East Farm,"Bhagalpur, Bihar",42,Alluvial
+21,Punjab Golden Farm,"Ludhiana, Punjab",197,Alluvial
+22,Majha Crop Farm,"Amritsar, Punjab",175,Alluvial
+23,Malwa Punjab Farm,"Bathinda, Punjab",106,Alluvial
+24,Haryana Green Fields,"Karnal, Haryana",71,Alluvial
+25,Kurukshetra Agro Farm,"Kurukshetra, Haryana",225,Alluvial
+26,Hisar Harvest Farm,"Hisar, Haryana",106,Sandy Loam
+27,Rajasthan Dryland Farm,"Jaipur, Rajasthan",57,Sandy
+28,Aravalli Agro Farm,"Udaipur, Rajasthan",59,Loamy
+29,Bikaner Field Farm,"Bikaner, Rajasthan",203,Sandy
+30,Bharatpur Plains Farm,"Bharatpur, Rajasthan",157,Alluvial
+31,Karnataka Plateau Farm,"Bengaluru, Karnataka",196,Red
+32,Tungabhadra Agro Farm,"Davangere, Karnataka",182,Black
+33,Mysuru Harvest Farm,"Mysuru, Karnataka",144,Red
+34,Kaveri Delta Farm,"Mandya, Karnataka",228,Red
+35,Telangana Green Farm,"Hyderabad, Telangana",113,Red
+36,Warangal Crop Farm,"Warangal, Telangana",145,Red
+37,Godavari Telangana Farm,"Nizamabad, Telangana",200,Black
+38,Andhra Delta Farm,"Guntur, Andhra Pradesh",160,Alluvial
+39,Krishna Coastal Farm,"Vijayawada, Andhra Pradesh",205,Alluvial
+40,Rayalaseema Agro Farm,"Kurnool, Andhra Pradesh",152,Red
+41,Tamil Nadu Plains Farm,"Coimbatore, Tamil Nadu",176,Red
+42,Cauvery Farm,"Thanjavur, Tamil Nadu",50,Alluvial
+43,Madurai Harvest Farm,"Madurai, Tamil Nadu",85,Red
+44,Kerala Green Farm,"Palakkad, Kerala",97,Laterite
+45,Odisha Delta Farm,"Cuttack, Odisha",56,Alluvial
+46,Chhattisgarh Crop Farm,"Raipur, Chhattisgarh",86,Black
+47,Assam Valley Farm,"Guwahati, Assam",61,Alluvial
+48,West Bengal Plains Farm,"Bardhaman, West Bengal",95,Alluvial
+49,Jharkhand Agro Farm,"Ranchi, Jharkhand",164,Red
+50,Gujarat Cotton Farm,"Ahmedabad, Gujarat",111,Black
