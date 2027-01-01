@@ -59,32 +59,30 @@ smart-agriculture-analytics-platform/
 │   ├── farm_master.csv
 │   └── harvest_records_5000.csv
 ├── src/
-│   ├── task1_database.py
-│   ├── task2_eda.py
-│   ├── task3_prediction.py
-│   ├── task4_weather_soil.py
-│   ├── task5_dashboard.py
-│   └── task6_gen_report.py
+│   ├── database.py
+│   ├── eda.py
+│   ├── prediction.py
+│   ├── weather_soil.py
+│   ├── dashboard.py
+│   └── gen_report.py
 ├── charts/
-│   ├── .gitkeep
 │   ├── yield_trend.png
 │   ├── avg_yield_crop.png
 │   ├── avg_yield_soil.png
 │   ├── rainfall_vs_yield.png
 │   └── actual_vs_predicted.png
 ├── reports/
-│   ├── .gitkeep
 │   ├── crop_cotton_report.pdf
 │   ├── farm_1_report.pdf
 │   └── my_farm_report.pdf
 └── docs/
     └── screenshots/
-        ├── 1.jpeg
-        ├── 2.jpeg
-        ├── 3.1.jpeg
-        ├── 3.jpeg
-        ├── 4.jpeg
-        └── 5.jpeg
+        ├── Dashboard Overview.jpeg
+        ├── Yield Trend.jpeg
+        ├── Weather & Soil Impact.jpeg
+        ├── Weather & Soil Impact(1).jpeg
+        ├── Yield Predictor.jpeg
+        └── Crop Performance.jpeg
 ```
 
 ## 🚀 Getting Started
