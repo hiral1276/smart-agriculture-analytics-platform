@@ -21,10 +21,20 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 
 ### Dashboard Captures (`docs/screenshots/`)
 - `Dashboard Overview.jpeg` — Dashboard Overview (653,691 t total production, 1.91 t avg yield/acre, 50 farms, 10 crops)
+![Dashboard Overview](docs/screenshots/Dashboard Overview.jpeg)
+
 - `Yield Trend.jpeg` — Yield Trends Over Years (2020–2024 with crop filter)
+
+  
 - `Weather & Soil Impact.jpeg` & `Weather & Soil Impact(1).jpeg` — Feature Correlation Matrix & Yield vs. Fertilizer scatter
+
+  
 - `Yield Predictor.jpeg` — Crop Yield Predictor (R² = 0.864, MAE = 36.0 t, RMSE = 51.8 t)
+
+  
 - `Crop Performance.jpeg` — Crop Performance Summary table
+
+  
 
 ### Generated Charts & Sample Reports
 - `charts/yield_trend.png` — Overall average yield trend (2020–2024)
