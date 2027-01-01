@@ -27,13 +27,15 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 ![Yield Trends](docs/screenshots/Yield_Trend.jpeg)
   
 - `Weather & Soil Impact.jpeg` & `Weather & Soil Impact(1).jpeg` — Feature Correlation Matrix & Yield vs. Fertilizer scatter
+![Weather & Soil Impact](docs/screenshots/Weather_and_Soil_Impact.jpeg)
 
+![Weather & Soil Impact — Correlation Matrix](docs/screenshots/Weather_and_Soil_Impact(1).jpeg)
   
 - `Yield Predictor.jpeg` — Crop Yield Predictor (R² = 0.864, MAE = 36.0 t, RMSE = 51.8 t)
-
+![Crop Yield Predictor](docs/screenshots/Yield_Predictor.jpeg)
   
 - `Crop Performance.jpeg` — Crop Performance Summary table
-
+![Crop Performance Summary](docs/screenshots/Crop_Performance.jpeg)
   
 
 ### Generated Charts & Sample Reports
