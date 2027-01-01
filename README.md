@@ -43,13 +43,13 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 ![Actual vs Predicted Yield](charts/actual_vs_predicted.jpeg)
 
 - `reports/crop_cotton_report.pdf` — (Cotton, 500 records, 67.9 t avg yield)
-![Cotton Crop Planning Report](reports/crop_cotton_report.pdf)
+[Cotton Crop Planning Report](reports/crop_cotton_report.pdf)
 
 - `reports/farm_1_report.pdf` — (Green Valley Farm, 100 records, 185.1 t avg yield)
-![Green Valley Farm Report (ID 1)](reports/farm_1_report.pdf)
+[Green Valley Farm Report (ID 1)](reports/farm_1_report.pdf)
 
 - `reports/my_farm_report.pdf` — (Vidarbha Harvest Farm, 100 records, 199.7 t avg yield)
-![Vidarbha Harvest Farm Report (ID 5)](reports/my_farm_report.pdf)
+[Vidarbha Harvest Farm Report (ID 5)](reports/my_farm_report.pdf)
 
 ## 🛠️ Tech Stack
 
