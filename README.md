@@ -104,12 +104,12 @@ smart-agriculture-analytics-platform/
 │   └── my_farm_report.pdf
 └── docs/
     └── screenshots/
-        ├── Dashboard Overview.jpeg
-        ├── Yield Trend.jpeg
-        ├── Weather & Soil Impact.jpeg
-        ├── Weather & Soil Impact(1).jpeg
-        ├── Yield Predictor.jpeg
-        └── Crop Performance.jpeg
+        ├── Dashboard_Overview.jpeg
+        ├── Yield_Trend.jpeg
+        ├── Weather_and_Soil_Impact.jpeg
+        ├── Weather_and_Soil_Impact(1).jpeg
+        ├── Yield_Predictor.jpeg
+        └── Crop_Performance.jpeg
 ```
 
 ## 🚀 Getting Started
