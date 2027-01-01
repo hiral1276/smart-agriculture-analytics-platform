@@ -66,8 +66,14 @@ smart-agriculture-analytics-platform/
 │   ├── task5_dashboard.py
 │   └── task6_gen_report.py
 ├── charts/
-│   └── .gitkeep
+│   ├── .gitkeep
+│   ├── yield_trend.png
+│   ├── avg_yield_crop.png
+│   ├── avg_yield_soil.png
+│   ├── rainfall_vs_yield.png
+│   └── actual_vs_predicted.png
 ├── reports/
+│   ├── .gitkeep
 │   ├── crop_cotton_report.pdf
 │   ├── farm_1_report.pdf
 │   └── my_farm_report.pdf
@@ -79,6 +85,7 @@ smart-agriculture-analytics-platform/
         ├── 3.jpeg
         ├── 4.jpeg
         └── 5.jpeg
+```[cite: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 25, 28, 31, 32, 33, 34, 35]
 ```
 
 ## 🚀 Getting Started
