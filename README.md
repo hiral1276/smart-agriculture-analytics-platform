@@ -24,7 +24,7 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 ![Dashboard Overview](docs/screenshots/Dashboard_Overview.jpeg)
 
 - `Yield Trend.jpeg` — Yield Trends Over Years (2020–2024 with crop filter)
-
+![Yield Trends](docs/screenshots/Yield_Trend.jpeg)
   
 - `Weather & Soil Impact.jpeg` & `Weather & Soil Impact(1).jpeg` — Feature Correlation Matrix & Yield vs. Fertilizer scatter
 
