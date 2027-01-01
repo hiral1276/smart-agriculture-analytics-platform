@@ -29,13 +29,27 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 ### Generated Charts & Sample Reports
 - `charts/yield_trend.png` — Overall average yield trend (2020–2024)
 ![Yield Trend Over Years](charts/yield_trend.jpeg)
+
 - `charts/avg_yield_crop.png` — Average yield by crop type
+![Average Yield by Crop Type](charts/avg_yield_crop.jpeg)
+
 - `charts/avg_yield_soil.png` — Average yield by soil type
+![Average Yield by Soil Type](charts/avg_yield_soil.jpeg)
+
 - `charts/rainfall_vs_yield.png` — Rainfall vs. yield scatter plot
+![Rainfall vs Yield](charts/rainfall_vs_yield.jpeg)
+
 - `charts/actual_vs_predicted.png` — Linear regression actual vs. predicted fit
-- `reports/crop_cotton_report.pdf` — Sample crop report (Cotton, 500 records, 67.9 t avg yield)
-- `reports/farm_1_report.pdf` — Sample farm report (Green Valley Farm, 100 records, 185.1 t avg yield)
-- `reports/my_farm_report.pdf` — Sample farm report (Vidarbha Harvest Farm, 100 records, 199.7 t avg yield)
+![Actual vs Predicted Yield](charts/actual_vs_predicted.jpeg)
+
+- `reports/crop_cotton_report.pdf` — (Cotton, 500 records, 67.9 t avg yield)
+![Cotton Crop Planning Report](reports/crop_cotton_report.pdf)
+
+- `reports/farm_1_report.pdf` — (Green Valley Farm, 100 records, 185.1 t avg yield)
+![Green Valley Farm Report (ID 1)](reports/farm_1_report.pdf)
+
+- `reports/my_farm_report.pdf` — (Vidarbha Harvest Farm, 100 records, 199.7 t avg yield)
+![Vidarbha Harvest Farm Report (ID 5)](reports/my_farm_report.pdf)
 
 ## 🛠️ Tech Stack
 
