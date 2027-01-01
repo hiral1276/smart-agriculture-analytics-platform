@@ -28,6 +28,7 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 
 ### Generated Charts & Sample Reports
 - `charts/yield_trend.png` — Overall average yield trend (2020–2024)
+![Yield Trend Over Years](charts/yield_trend.jpeg)
 - `charts/avg_yield_crop.png` — Average yield by crop type
 - `charts/avg_yield_soil.png` — Average yield by soil type
 - `charts/rainfall_vs_yield.png` — Rainfall vs. yield scatter plot
