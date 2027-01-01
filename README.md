@@ -21,7 +21,7 @@ An end-to-end **MIT-WPU M.Sc. Data Science & Big Data Analytics (Semester 1)** p
 
 ### Dashboard Captures (`docs/screenshots/`)
 - `Dashboard Overview.jpeg` — Dashboard Overview (653,691 t total production, 1.91 t avg yield/acre, 50 farms, 10 crops)
-![Dashboard Overview](docs/screenshots/Dashboard Overview.jpeg)
+![Dashboard Overview](docs/screenshots/Dashboard_Overview.jpeg)
 
 - `Yield Trend.jpeg` — Yield Trends Over Years (2020–2024 with crop filter)
 
